@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:41:25.827421+00:00",
+  "generatedAt": "2026-12-02T01:35:54.862089+00:00",
   "news": [
     {
       "title": "EuroNMC: A New European Network for Neuromorphic Computing",
@@ -160,30 +160,6 @@
       "summary": "The NeuMat Research Network Map is being developed to provide a comprehensive picture of the organisations contributing to neuromorphic technologies research and innovation across the UK. The map will help connect…",
       "source": "neumat",
       "sourceLabel": "NeuMat"
-    },
-    {
-      "title": "Compute Is No Longer a Technical Detail",
-      "url": "https://neuroware-ikc.com/updates/compute-is-no-longer-a-technical-detail/",
-      "date": "2026-11-30",
-      "summary": "Part of our educational series unpacking the computing principles behind next-generation AI systems.",
-      "source": "neuroware",
-      "sourceLabel": "NeuroWare"
-    },
-    {
-      "title": "What is event-driven computing?",
-      "url": "https://neuroware-ikc.com/updates/what-is-event-driven-computing/",
-      "date": "2026-11-30",
-      "summary": "Part of our educational series on neuromorphic computing - explaining the principles, debunking myths and exploring its role in the future of compute.",
-      "source": "neuroware",
-      "sourceLabel": "NeuroWare"
-    },
-    {
-      "title": "What is the von Neumann bottleneck, and why does it matter now?",
-      "url": "https://neuroware-ikc.com/updates/what-is-the-von-neumann-bottleneck-and-why-does-it-matter-now/",
-      "date": "2026-11-30",
-      "summary": "Part of our educational series unpacking the computing principles behind next-generation AI systems.",
-      "source": "neuroware",
-      "sourceLabel": "NeuroWare"
     },
     {
       "title": "NeuroWare Contributes Evidence to Parliamentary Inquiry on Low-Energy Computing",
