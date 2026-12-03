@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:36:07.007744+00:00",
+  "generatedAt": "2026-12-03T06:33:34.126439+00:00",
   "source": "https://www.neumat.co.uk/network/",
   "organisations": [
     {
@@ -268,6 +268,21 @@
       "lat": 51.51481,
       "lng": -0.094793,
       "website": "https://www.rayd.tech"
+    },
+    {
+      "id": "3059",
+      "name": "Regent College London",
+      "type": "Academia",
+      "specialisms": [
+        "Materials",
+        "Devices",
+        "Oxides",
+        "Chalcogenides",
+        "Organic / polymer electronics"
+      ],
+      "lat": 51.461488,
+      "lng": -0.20045,
+      "website": "https://www.rcl.ac.uk/"
     },
     {
       "id": "3045",
