@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:23:38.792777+00:00",
+  "generatedAt": "2026-12-07T18:45:12.681446+00:00",
   "events": [
     {
       "title": "International workshop: Machine Learning Meets Photonics 2025",
@@ -210,6 +210,16 @@
       "sourceLabel": "NeuMat",
       "status": "past",
       "sortDate": "2026-11-23T00:00:00+00:00"
+    },
+    {
+      "title": "NeuMat Spotlight: Brainhack Warsaw 2027",
+      "date": "8 December 2026",
+      "location": "",
+      "url": "https://www.neumat.co.uk/news/news-articles/brainhack-warsaw-2027/",
+      "source": "neumat",
+      "sourceLabel": "NeuMat",
+      "status": "upcoming",
+      "sortDate": "2026-12-08T00:00:00+00:00"
     },
     {
       "title": "\u00a332M AI Hardware Challenge Opens for Applications",

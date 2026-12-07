@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:23:55.913426+00:00",
+  "generatedAt": "2026-12-07T18:45:33.687146+00:00",
   "news": [
     {
       "title": "EuroNMC: A New European Network for Neuromorphic Computing",
@@ -82,6 +82,14 @@
       "sourceLabel": "NeuroSYNC"
     },
     {
+      "title": "NeuMat Spotlight: Brainhack Warsaw 2027",
+      "url": "https://www.neumat.co.uk/news/news-articles/brainhack-warsaw-2027/",
+      "date": "2026-12-02",
+      "summary": "Registration is now open for Team Leaders for Brainhack Warsaw 2027 , a three-day international event bringing together neuroscience, AI, data science and neurotechnology communities. Limited travel support is available…",
+      "source": "neumat",
+      "sourceLabel": "NeuMat"
+    },
+    {
       "title": "£32M AI Hardware Challenge Opens for Applications",
       "url": "https://www.neumat.co.uk/news/news-articles/ai-hardware-challenge/",
       "date": "2026-11-27",
@@ -150,14 +158,6 @@
       "url": "https://www.neumat.co.uk/news/news-articles/neumat-spotlight-building-europe-s-neuromorphic-future-through-euronmc/",
       "date": "2026-09-29",
       "summary": "The European neuromorphic computing community has received a major boost with the launch of the new COST Action European Network for NeuroMorphic Computing (EuroNMC, CA25118) . Officially approved in May 2026 and…",
-      "source": "neumat",
-      "sourceLabel": "NeuMat"
-    },
-    {
-      "title": "Help Shape the UK Neuromorphic Research Network Map",
-      "url": "https://www.neumat.co.uk/news/news-articles/uk-neuromorphic-research-network-map/",
-      "date": "2026-09-25",
-      "summary": "The NeuMat Research Network Map is being developed to provide a comprehensive picture of the organisations contributing to neuromorphic technologies research and innovation across the UK. The map will help connect…",
       "source": "neumat",
       "sourceLabel": "NeuMat"
     },
