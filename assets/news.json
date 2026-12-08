@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:45:33.687146+00:00",
+  "generatedAt": "2026-12-08T17:51:14.844035+00:00",
   "news": [
     {
       "title": "EuroNMC: A New European Network for Neuromorphic Computing",
@@ -82,6 +82,14 @@
       "sourceLabel": "NeuroSYNC"
     },
     {
+      "title": "New EPSRC RaRE Network+ Launch Event Announced",
+      "url": "https://www.neumat.co.uk/news/news-articles/rare-networkplus-launch/",
+      "date": "2026-12-08",
+      "summary": "NeuMat members are invited to attend the launch of the EPSRC-funded RaRE Network+ on 28 January 2027 at the Royal Society, bringing together researchers, industry and funders to support collaboration, innovation and new…",
+      "source": "neumat",
+      "sourceLabel": "NeuMat"
+    },
+    {
       "title": "NeuMat Spotlight: Brainhack Warsaw 2027",
       "url": "https://www.neumat.co.uk/news/news-articles/brainhack-warsaw-2027/",
       "date": "2026-12-02",
@@ -150,14 +158,6 @@
       "url": "https://www.neumat.co.uk/news/news-articles/connecting-the-neuromorphic-ecosystem/",
       "date": "2026-10-02",
       "summary": "Join Innovate UK Business Connect online on 29 October 2026, 10:00-11:30 , for a webinar exploring the opportunities emerging from neuromorphic computing and energy-efficient AI . NeuMat's Principal Investigator…",
-      "source": "neumat",
-      "sourceLabel": "NeuMat"
-    },
-    {
-      "title": "NeuMat Spotlight: Building Europe’s Neuromorphic Future through EuroNMC",
-      "url": "https://www.neumat.co.uk/news/news-articles/neumat-spotlight-building-europe-s-neuromorphic-future-through-euronmc/",
-      "date": "2026-09-29",
-      "summary": "The European neuromorphic computing community has received a major boost with the launch of the new COST Action European Network for NeuroMorphic Computing (EuroNMC, CA25118) . Officially approved in May 2026 and…",
       "source": "neumat",
       "sourceLabel": "NeuMat"
     },
