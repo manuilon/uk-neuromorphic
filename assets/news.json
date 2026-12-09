@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:51:14.844035+00:00",
+  "generatedAt": "2026-12-09T20:12:00.695347+00:00",
   "news": [
     {
       "title": "EuroNMC: A New European Network for Neuromorphic Computing",
@@ -160,6 +160,14 @@
       "summary": "Join Innovate UK Business Connect online on 29 October 2026, 10:00-11:30 , for a webinar exploring the opportunities emerging from neuromorphic computing and energy-efficient AI . NeuMat's Principal Investigator…",
       "source": "neumat",
       "sourceLabel": "NeuMat"
+    },
+    {
+      "title": "NeuroWare Makes First Catalyst Fund Awards",
+      "url": "https://neuroware-ikc.com/updates/first-catalyst-awards/",
+      "date": "2026-12-09",
+      "summary": "NeuroWare has awarded £430,000 to seven pioneering projects through its inaugural Catalyst Fund, supporting the development of neuromorphic technologies for real-world applications.",
+      "source": "neuroware",
+      "sourceLabel": "NeuroWare"
     },
     {
       "title": "NeuroWare Contributes Evidence to Parliamentary Inquiry on Low-Energy Computing",
