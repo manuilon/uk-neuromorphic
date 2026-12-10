@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:12:00.695347+00:00",
+  "generatedAt": "2026-12-10T22:08:30.382275+00:00",
   "news": [
     {
       "title": "EuroNMC: A New European Network for Neuromorphic Computing",
@@ -160,6 +160,14 @@
       "summary": "Join Innovate UK Business Connect online on 29 October 2026, 10:00-11:30 , for a webinar exploring the opportunities emerging from neuromorphic computing and energy-efficient AI . NeuMat's Principal Investigator…",
       "source": "neumat",
       "sourceLabel": "NeuMat"
+    },
+    {
+      "title": "AI Minister Learns About NeuroWare's Vision for Brain-Inspired Computing",
+      "url": "https://neuroware-ikc.com/ai-minister-visits-neuroware/",
+      "date": "2026-12-10",
+      "summary": "As AI adoption accelerates, reducing the energy required to power future computing systems is becoming an increasingly important challenge. During a visit to UCL, AI Minister Kanishka Narayan MP met NeuroWare…",
+      "source": "neuroware",
+      "sourceLabel": "NeuroWare"
     },
     {
       "title": "NeuroWare Makes First Catalyst Fund Awards",
