@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:01:19.504221+00:00",
+  "generatedAt": "2026-12-16T16:50:59.946616+00:00",
   "news": [
     {
       "title": "EuroNMC: A New European Network for Neuromorphic Computing",
@@ -226,10 +226,5 @@
       "sourceLabel": "NeuroWare"
     }
   ],
-  "errors": [
-    {
-      "source": "neuroware",
-      "error": "Expecting value: line 1 column 1 (char 0)"
-    }
-  ]
+  "errors": []
 }
