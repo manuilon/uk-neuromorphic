@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:34:12.367098+00:00",
+  "generatedAt": "2026-12-22T13:40:39.790055+00:00",
   "news": [
     {
       "title": "EuroNMC: A New European Network for Neuromorphic Computing",
@@ -82,6 +82,14 @@
       "sourceLabel": "NeuroSYNC"
     },
     {
+      "title": "UK–Canada neuromorphic computing webinar to explore new research collaborations",
+      "url": "https://www.neumat.co.uk/news/news-articles/canute-neuromorphic-computing-webinar/",
+      "date": "2026-12-21",
+      "summary": "CANUTE invites researchers and industry innovators to a matchmaking webinar on 19 January 2027 , with early-career researchers particularly encouraged to participate.",
+      "source": "neumat",
+      "sourceLabel": "NeuMat"
+    },
+    {
       "title": "New EPSRC RaRE Network+ Launch Event Announced",
       "url": "https://www.neumat.co.uk/news/news-articles/rare-networkplus-launch/",
       "date": "2026-12-08",
@@ -150,14 +158,6 @@
       "url": "https://www.neumat.co.uk/news/news-articles/new-neumat-podcast-from-memristors-to-neuromorphic-computing-building-the-future-of-ai-hardware/",
       "date": "2026-10-14",
       "summary": "What will it take to make artificial intelligence more energy efficient, secure, and sustainable? Why are researchers looking beyond conventional computing architectures, and how could emerging memory technologies help…",
-      "source": "neumat",
-      "sourceLabel": "NeuMat"
-    },
-    {
-      "title": "Connecting the UK’s Neuromorphic Computing Ecosystem",
-      "url": "https://www.neumat.co.uk/news/news-articles/connecting-the-neuromorphic-ecosystem/",
-      "date": "2026-10-02",
-      "summary": "Join Innovate UK Business Connect online on 29 October 2026, 10:00-11:30 , for a webinar exploring the opportunities emerging from neuromorphic computing and energy-efficient AI . NeuMat's Principal Investigator…",
       "source": "neumat",
       "sourceLabel": "NeuMat"
     },
