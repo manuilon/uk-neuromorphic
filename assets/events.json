@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:50:16.782912+00:00",
+  "generatedAt": "2026-12-28T15:50:52.582805+00:00",
   "events": [
     {
       "title": "International workshop: Machine Learning Meets Photonics 2025",
@@ -282,10 +282,5 @@
       "sortDate": "2027-06-14T00:00:00+00:00"
     }
   ],
-  "errors": [
-    {
-      "source": "neuroware",
-      "error": "Expecting value: line 1 column 1 (char 0)"
-    }
-  ]
+  "errors": []
 }
